@@ -11,3 +11,4 @@
 *.exe
 *.dll
 *.user
+/driver/

@@ -165,11 +165,6 @@ The UI refresh interval (250 ms) affects display, not policy decisions.
 
 ## Build
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 Use Visual Studio 2022 Desktop C++, CMake 3.20+ and the Windows SDK:
 
@@ -187,7 +182,7 @@ rejection. They do not load The evaluation minifilter or prove its runtime behav
 ## Commercial integration
 
 Public application, two-file SDK, examples and installer sources: [MIT](LICENSE).
-The evaluation driver source is documented in [driver/README.md](driver/README.md); full/commercial implementation is excluded; evaluation/production binary
+The evaluation driver is supplied as a prebuilt binary. Full/commercial implementation is excluded; evaluation/production binary
 redistribution uses separate terms. This preview has no technical trial timer or
 online activation enforcement.
 
